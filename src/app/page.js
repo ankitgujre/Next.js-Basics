@@ -10,7 +10,7 @@ export default function Home() {
     <div className={styles.page}>
       <main className={styles.main}>
         <h1>Event, Functions and State</h1>
-        <button onClick={()=>alert("Hello Nextjs")}>Click me</button>
+        <button onClick={apple}>Click me</button>
       </main>
 
       
