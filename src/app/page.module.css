@@ -26,6 +26,7 @@
   align-items: flex-start;
   justify-content: space-between;
   background-color: var(--foreground);
+  /* background-color: greenyellow; */
   padding: 120px 60px;
 }
 
