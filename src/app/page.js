@@ -1,12 +1,16 @@
-
+'use client'
 import styles from "./page.module.css";
 
 export default function Home() {
+
+  const apple=()=>{
+    alert("fruit")
+  }
   return (
     <div className={styles.page}>
       <main className={styles.main}>
-        <h1>Hello Next</h1>
-        <User name="om prakash"/>
+        <h1>Event, Functions and State</h1>
+        <button onClick={()=>alert("Hello Nextjs")}>Click me</button>
       </main>
 
       
@@ -14,10 +18,3 @@ export default function Home() {
   );
 }
 
-const User=(props)=>{
-        return(
-          <div>
-            <h1>My Name is {props.name} gujre</h1>
-          </div>
-        ) 
-      }
